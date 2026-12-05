@@ -4,12 +4,14 @@
 The image itself, entry.png, is checked into this repository next to
 this program. It is a 1024x1024 newspaper front page, "THE WORLD IN
 ONE DAY — SATURDAY, 5 DECEMBER 2026", summing up the world's news of
-5 December 2026: the lead story "F-16 DOWN IN THE STRAIT OF HORMUZ"
-(with a drawn jet-over-the-sea scene and rescue boat), "Hostages
-seized at Reko Diq mine" (Pakistan), "Bolton jailed; Waltz named
-press secretary" (Washington), and briefs on the Fujian tunnel fire,
-the Russian nuclear centre blast, the Kyiv attack, the world's
-largest wildlife crossing opening in California, and markets sliding.
+5 December 2026: a six-number stats strip, 11 numbered story cards
+(F-16 down in the Strait of Hormuz, Kyiv missiles, Reko Diq hostages,
+Fujian tunnel fire, Houthi fire at Riyadh, the Bitcoin crash, Waltz
+named press secretary, Tunisia migrants, Flinders Island fire, Fiji
+quake, Gaza floods), a world map with 11 pins, 18 more stories, and
+a footer listing stories left out because they are not 5 December
+news. It is drawn by draw.py (Pillow, deterministic) and checked in
+here as entry.png.
 
 This program does nothing but copy that image to the output path.
 It uses only the Python standard library, needs no network, no
